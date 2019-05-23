@@ -16,4 +16,7 @@ Er is een settings.json bestand nodig met de volgende inhoud:
 }
 ```
 
-De waarde voor 'uploadFolder' moet een map zijn op je harde schijf.
+De waarde voor 'uploadFolder' moet een map zijn op je harde schijf. Zet het settings.json bestand in de root van het project.
+
+# Starten 
+De applicatie start je door eerst `meteor npm install` en daarna `meteor --settings settings.json` uit te voeren. Op localhost:3000 draait nu een meteor applicatie.
