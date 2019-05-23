@@ -4,5 +4,5 @@ Welcome to the geoide-admin wiki!
 
 1. [[Ontwikkelen]]
 1. Testen
-1. Bouwen
-1. Releasen
+1. [[Bouwen]]
+1. [[Releasen]]
