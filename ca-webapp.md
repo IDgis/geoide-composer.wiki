@@ -14,7 +14,13 @@ wfs versie is 1.1.0
 ## Contractpercelen
 - De laag contractpercelen bevat de laag '___Contractpercelen' uit bovenstaande wms.
 - Deze laag heeft als featureType-service bovenstaande wfs met als FeatureType 'cg:contract_gebruiker_env'.
-- De properties zijn 'Gebruiker', 'Contractnummer' en eventueel 'Objectnaam'. 
+- De properties zijn 'gebruiker' (label:Gebruiker), 'contractnr' (label: Contractnummer) en eventueel 'objectnaam' (label: Objectnaam). 
+- Zet bij beide de vinkjes voor 'Zoeken' en 'Info' aan
+## Kadastrale percelen
+- De laag Kadastrale percelenbevat de laag '___kadpercelen_default' uit bovenstaande wms.
+- Deze laag heeft als featureType-service bovenstaande wfs met als FeatureType 'kpd:kadpercelen_default'.
+- De properties zijn 'perceel_gemcode' (label:Kad.perceel - gem.code) en 'perceel_gemnaam' (label: Kad.perceel - gem.naam). 
 - Zet bij beide de vinkjes voor 'Zoeken' en 'Info' aan
 
 # Kaarten
+De kaart heeft in elk geval de hierboven aangemaakte lagen 'Contractpercelen' en 'Kadastrale percelen'.
