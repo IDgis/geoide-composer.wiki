@@ -1,6 +1,9 @@
 <div align="right"><A href="https://github.com/IDgis/geoide-develop/wiki">Geoide-overzicht</A></div>
+## Beheer
 
-Welcome to the geoide-admin wiki!
+
+
+## Ontwikkelen
 
 1. [[Ontwikkelen]]
 1. Testen
