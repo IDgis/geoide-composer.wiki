@@ -1,6 +1,6 @@
 # Composer
 De composer voor Ca-webapp is te bereiken op https://composer.geoide.nl
-De <server> variable van de wms en wfs staat in de google drive spreadsheet in de kolom 'CA-webapp adres'
+De \<server\> variable van de wms en wfs staat in de google drive spreadsheet in de kolom 'CA-webapp adres'
 # Services
 
 ## wms
