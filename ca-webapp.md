@@ -12,11 +12,8 @@ wfs versie is 1.1.0
 
 ## Lagen
 ### Contractpercelen
-De laag contractpercelen bevat de laag '___Contractpercelen' uit bovenstaande wms.
-
-Deze laag heeft als featureType-service bovenstaande wfs met als FeatureType 'cg:contract_gebruiker_env'.
-
-De properties zijn 'Gebruiker' en 'Contractnummer'. 
-
-Zet bij beide de vinkjes voor 'Zoeken' en 'Info' aan
+- De laag contractpercelen bevat de laag '___Contractpercelen' uit bovenstaande wms.
+- Deze laag heeft als featureType-service bovenstaande wfs met als FeatureType 'cg:contract_gebruiker_env'.
+- De properties zijn 'Gebruiker' en 'Contractnummer'. 
+- Zet bij beide de vinkjes voor 'Zoeken' en 'Info' aan
 ## Kaarten
